@@ -3,7 +3,6 @@ node_modules/
 tmp/
 *.log
 .idea/
-.nyc_output/
 .vscode/
 dist/
 package-lock.json
